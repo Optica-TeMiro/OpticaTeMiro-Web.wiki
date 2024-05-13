@@ -1,1 +1,1 @@
-## Link acceso a la wiki de la organización de  [Optica-TeMiro](https://github.com/Optica-TeMiro/OpticaTeMiro-Web/wiki)
+## Link acceso a la wiki de la organización de  [Optica-TeMiro](https://github.com/Optica-TeMiro/OpticaTeMiro-App/wiki)
